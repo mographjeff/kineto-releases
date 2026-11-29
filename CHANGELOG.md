@@ -2,6 +2,59 @@
 
 The short version of each entry also appears in the app: **Help ▸ What's New in Brio…** (Kineto became Brio in 0.5.0.)
 
+## 0.11.0 — November 2026
+
+Spreadsheets drive your animation, bar chart races, 3D scene import, Google Fonts on demand, and a new look.
+
+### Data and charts
+
+- **Data items:** import a CSV, Excel (.xlsx), LibreOffice (.ods) or JSON file, or paste a Google Sheets share link. The data is saved in the project; **Refresh** re-reads it and **Auto-Refresh** watches the file.
+- **Data effector** (Geo Ops): each clone reads a row, so bars grow, move or recolour from your numbers. Cloner counts can follow the row count, and colours can come from a column.
+- **Expressions:** `data(name, row, column)`, `dataRows`, `dataColumns`, and After Effects' `footage(name).dataValue([c, r])`.
+- **Charts from data:** bar, line and pie charts, chart presets, labels placed on the chart as one text layer, New Text from Data, and **Keyframes from Data**.
+- **Render one version per row:** a single template renders a video for every row of a sheet.
+- **Bar chart races:** New Chart from Data ▸ Bar Chart Race builds an animated, ranked race. Choose palettes, a by-rank gradient, shading and rounded corners, put images on the bars, and the race's text follows its timing.
+
+### 3D scene import
+
+- **File ▸ Import** a `.gltf`, `.glb` or `.chan` file to bring in the camera, lights and objects from Blender or a tracker (Nuke, 3DEqualizer, SynthEyes). Animated cameras line up with the rendered plate.
+- Flat surfaces, such as a screen in the scene, get their own comp to put graphics on, already parented to the surface.
+
+### Fonts and text
+
+- **Brio Fonts:** the whole Google Fonts library inside the font picker, downloaded on demand. Sort A–Z or by popularity, filter by style, keep your two most recent fonts at the top, and see each family drawn in its own face.
+- A **Weight** menu for text, beyond Bold.
+- A text layer is named after its words until you rename it.
+- Triple-click selects all the text in the viewer editor.
+
+### Timeline
+
+- Drag clips into another lane; the clip shows as a ghost where it will land. Paste into a selected lane at the playhead.
+- New lanes are named Lane 1, Lane 2…
+- Trimming an audio clip reveals the waveform instead of dragging it along, and waveforms are drawn at full screen resolution.
+- **⇧Y** arms the Slip tool.
+- **Return** renames the selected layer, comp or footage; double-click opens a layer's contents.
+- Trim Out (⌥]) keeps the frame under the playhead.
+- The selected bar has a fine grain under a bright edge, and keyframes on collapsed rows read on any label colour.
+
+### Missing footage
+
+- A missing file draws SMPTE colour bars at its own size, with an icon in the Project panel and a warning when the project opens.
+- Double-click it to **Find…** (searches a folder for every missing file) or **Replace…**.
+
+### A new look
+
+- The Poppins typeface, Brio's own dark palette with a cyan accent, and tighter panels, property rows and transport controls.
+- **Window ▸ Theme Lab** edits every UI colour live, per theme, and copies your changes out as CSS.
+- The timecode no longer changes width while playing.
+
+### Fixes
+
+- Windows: menus draw above floating panels.
+- Saved workspaces keep closed panels closed.
+- The comp's Dynamics settings are available when the dynamics come from clones or soft bodies, not only rigid bodies.
+- Hidden layers can't be grabbed or edited in the viewer.
+
 ## 0.10.2 — November 2026
 
 A licence fix for Mac.
