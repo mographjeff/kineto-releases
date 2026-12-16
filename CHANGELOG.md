@@ -2,6 +2,68 @@
 
 The short version of each entry also appears in the app: **Help ▸ What's New in Brio…** (Kineto became Brio in 0.5.0.)
 
+## 0.12.0 — December 2026
+
+Splines in 2D and 3D with sweeps and lathes, sticker outlines and stacked extrusions, 3D clones that fall and tumble, curves right in the timeline, and theme presets.
+
+### Splines
+
+- **Spline shapes** in the Shapes tool: **Arc, Spiral, Helix, Wave, Cogwheel, Flower** and **Formula** (write X(t), Y(t) and Z(t)). Every setting is live and keyable; **Points** chooses Natural, Uniform or Adaptive point placement. Spiral has **Depth** and Helix **Height** in 3D comps.
+- **3D paths:** in a 3D comp every path point has depth. Move points with the red/green/blue **point gizmo**, ⇧-drag to lock an axis, or type a **Z**; Z keyframes like X and Y. A stroked path with depth draws as a lit tube.
+- **Point tools** on the Edit Path bar: **Smooth** (auto-bezier handles, in depth too), **Corner**, and **Auto** smoothing while you drag. Select a corner and drag its handle to round it; **⌥** cuts it straight. The **Path ▾** menu has Subdivide, Add Points Evenly, Reverse Path, Set First Point, Close/Open, Break at Point and Join Two Ends; **⌥⌫** deletes a point and keeps the shape.
+- **Sweep and Lathe** (Properties ▸ 3D Geometry): sweep a circle or another shape layer's outline along the paths, with Growth, Taper, Twist and Caps, or lathe a side profile round the layer's Y axis with Angle, Segments and Growth.
+- **Clones on splines:** Scatter on Path spaces copies by Count, Step or on the path's Points, with a looping Offset and Bank, in depth on 3D paths. Stamp on Points can align stamps to the path. The Replicator has a **Spline** layout for 3D models and primitives.
+- **Spline effector** (Geo Ops ▸ Effectors): pulls existing clones or letters onto a rail by Strength and falloff.
+- **Ride Path** (Transform): any layer travels along a shape layer's path at a keyable percentage, with Orient, Loop and Bank.
+- **Live Pathfinder:** **Boolean** picks which shapes merge, and Contents ▸ right-click **Merge Shapes ▸ Unite / Minus Front / Intersect / Exclude** combines them without losing the originals. A Cloner gets one merged shape.
+- A **Splines** sample and lesson on the Learn tab.
+
+### Sticker outlines
+
+- **Contour** (Geo Ops ▸ Generators): offset rings round a shape or text that merge across letters, or contour lines. Distance, Rings, Spacing, corners and a first-to-last ring colour.
+- **Stack Extrude**: a flat extruded slab behind the shape, in a solid colour or shaded near to far, with an edge line.
+- **Sticker**, **Sticker + Depth** and **Contour Lines** presets.
+- `hexColor()` (and AE's `hexToRgb`) in expressions, so colours can come from a sheet.
+
+### Dynamics
+
+- Extruded clones in a 3D comp fall, tumble, land face down and settle in stacks.
+- Replays and scrubs inside the cache bar are instant; the cache bars are purple.
+- Many extruded clones draw as one instanced mesh, and shadows render in far fewer passes. Fixed a viewer freeze with cloned 3D extrusions.
+- Comp-edge walls hold clones that start above the comp.
+- A force's strength can follow a **Slider Control**, so wind and turbulence animate; **Show in viewer** draws the force field as arrows.
+- Soft body letters keep their holes inside them; soft body, joint and force falloff settings stick, and dynamics work in precomps.
+- Cloners have a **Clones** mode (All / Iterate / Random) that never drops a clone.
+
+### Timeline and keyframes
+
+- **Inline graphs:** twirl an animated property open to edit its curves in the timeline, with every Graph Editor tool.
+- Drag across keyframe diamonds to add or remove keys on several layers at once.
+- Icon toggles show and hide the Blend, Matte, Link and Time columns; New Lane is in the right-click menu.
+
+### Text
+
+- **Bold, Italic and All Caps** apply to just the highlighted letters; turning Bold off restores the weight.
+
+### Themes and panels
+
+- **Theme Lab themes:** save your colours as named themes (Save, Save As, Rename, Delete), and **Import / Export** `.brio-theme` files to share them.
+- **Five presets:** Ember, Midnight, Moss, Graphite and Slate, each with a dark and a light side. Save As keeps your own copy to edit.
+- **Generate** builds a whole palette from a base colour and an accent, with Contrast and Tint sliders.
+- The focused panel has a rim in the accent colour, and the open tab is the panel's own colour so it joins the panel below.
+- Two panels sharing a header both keep their controls; the hidden panel's are dimmed.
+- The workspaces menu and colour picker stay on screen and draw above panel borders (Windows).
+- Clicking a colour's name in Theme Lab flashes it once and fades back.
+
+### Also
+
+- **Duplicate** in the operators' right-click menu.
+- The Brio colour picker everywhere, including the comp Background.
+- Bloom and Motion Blur are undoable; shadows no longer leak into creases.
+- Export matches the viewer for hidden groups and solo.
+- Return renames reliably, double-clicking a precomp opens it, and the swatches in the viewer recolour every element.
+- Captions settings show only on caption layers.
+
 ## 0.11.0 — November 2026
 
 Spreadsheets drive your animation, bar chart races, 3D scene import, Google Fonts on demand, and a new look.
